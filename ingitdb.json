@@ -1,12 +1,12 @@
 {
-    "version": "0.71.3",
+    "version": "0.71.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ingitdb/ingitdb-cli/releases/download/v0.71.3/ingitdb_0.71.3_windows_amd64.zip",
+            "url": "https://github.com/ingitdb/ingitdb-cli/releases/download/v0.71.4/ingitdb_0.71.4_windows_amd64.zip",
             "bin": [
                 "ingitdb.exe"
             ],
-            "hash": "33cc63f84967dabf2b0a3833ab3a44b8b6a3ec671ecb68025279bf6977da9726"
+            "hash": "4a88960367c5c19c1e90828f6deea254280f93351f21065658ea94069b1a9112"
         }
     },
     "homepage": "https://ingitdb.com",
